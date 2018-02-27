@@ -1,0 +1,2 @@
+神经网络浅讲：从神经元到深度学习：
+http://www.cnblogs.com/subconscious/p/5058741.html
